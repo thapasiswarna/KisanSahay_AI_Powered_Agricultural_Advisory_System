@@ -1,6 +1,6 @@
-# KisanSense GenAI 🌾
+# KisanSahay GenAI 🌾
 
-KisanSense GenAI is an AI-powered agricultural advisory system designed to help farmers with crop diseases, pest control, fertilizer usage, and government scheme queries.
+KisanSahay GenAI is an AI-powered agricultural advisory system designed to help farmers with crop diseases, pest control, fertilizer usage, and government scheme queries.
 
 ## Features
 - Natural language farming queries
